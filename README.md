@@ -3,7 +3,7 @@
 <h1>👋 Hi, I'm Moegammad Alexander</h1>
 
 <a href="https://github.com/Moe-Alex">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D8FF&center=true&vCenter=true&width=620&lines=Final-Year+Software+Developer+Student;C%23+%2F+.NET+%E2%80%A2+Azure+%E2%80%A2+Kotlin;Full-Stack+%26+DevOps;Open+to+Graduate+%26+Junior+Developer+Roles" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D8FF&center=true&vCenter=true&width=620&lines=Software+Developer;BCIS+Application+Development+(2026);C%23+%2F+.NET+%E2%80%A2+Azure+%E2%80%A2+Kotlin;Full-Stack+%26+DevOps;Open+to+Graduate+%26+Junior+Developer+Roles" alt="Typing intro" />
 </a>
 
 <br/>
@@ -18,9 +18,9 @@
 
 ## 🚀 About Me
 
-- 🎓 **Final-year BCIS student** (Application Development, NQF 7) at **Emeris** (formerly IIE MSA)
-- 🏆 **Distinctions** across programming, cloud and information systems, including **94%**, **93%** and **90%**
-- 💼 **Project Manager** on a real client project (Verteco). **Placed 3rd out of 22 groups in the modules Expo.**
+- 🎓 Completed a **BCIS in Application Development** (NQF 7) at **Emeris** (formerly IIE MSA) in 2026
+- 🏆 **17 distinctions** across 24 modules, with an **84% final-year average**
+- 💼 **Project Manager** on a real client project (Verteco). **Placed 3rd out of 22 groups in the modules Expo for our campus.**
 - ⚙️ **DevOps lead** on two team projects: Docker, CI/CD pipelines and cloud deployment
 - 📍 Based in **Johannesburg, South Africa**
 - 🎯 **Open to graduate and junior software developer roles**
@@ -36,7 +36,7 @@
 <h3 align="center">🛠️ Verteco SmartJob</h3>
 <p align="center"><b>Job-card system for a real client</b></p>
 
-<p align="center">A web and mobile system for field technicians: an ASP.NET Core MVC manager console, a .NET 10 REST API and an offline-capable .NET MAUI Android app on Azure. I was Project Manager of a six-person team and built the security layer (JWT, PBKDF2, lockout, audit trail).<br/><b>93%. Placed 3rd out of 22 groups in the modules Expo.</b></p>
+<p align="center">A web and mobile system for field technicians: an ASP.NET Core MVC manager console, a .NET 10 REST API and an offline-capable .NET MAUI Android app on Azure. I was Project Manager of a six-person team and built the security layer (JWT, PBKDF2, lockout, audit trail).<br/><b>Project mark: 84%. Placed 3rd out of 22 groups in the modules Expo for our campus.</b></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
@@ -53,7 +53,7 @@
 <h3 align="center">🛡️ HustleHub+</h3>
 <p align="center"><b>Secure freelance marketplace</b></p>
 
-<p align="center">A MERN marketplace with gig listings, bookings and a South African tax dashboard. I was Group Leader and DevOps lead: Docker and a 7-job GitHub Actions pipeline running API, end-to-end and security tests (Newman, Playwright, Trivy, SonarQube).<br/><b>94%</b></p>
+<p align="center">A MERN marketplace with gig listings, bookings and a South African tax dashboard. I was Group Leader and DevOps lead: Docker and a 7-job GitHub Actions pipeline running API, end-to-end and security tests (Newman, Playwright, Trivy, SonarQube).<br/><b>Project mark: 96%</b></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"/>
@@ -72,7 +72,7 @@
 <h3 align="center">🏋️ GymLeague</h3>
 <p align="center"><b>Gamified fitness app</b></p>
 
-<p align="center">A Kotlin Android app with XP, squads, challenges and offline sync. I owned the backend: an ASP.NET Core API on cloud PostgreSQL, containerised with Docker and deployed automatically to Render, plus Firebase push notifications.<br/><b>90%</b></p>
+<p align="center">A Kotlin Android app with XP, squads, challenges and offline sync. I owned the backend: an ASP.NET Core API on cloud PostgreSQL, containerised with Docker and deployed automatically to Render, plus Firebase push notifications.<br/><b>Project mark: 84%</b></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
@@ -89,7 +89,7 @@
 <h3 align="center">📡 Smart-X IoT Mesh</h3>
 <p align="center"><b>IoT network monitor</b></p>
 
-<p align="center">A .NET 10 API and Blazor WebAssembly client that monitor a simulated sensor mesh. Built on data structures I wrote from scratch (AVL tree, min-heap, graph, disjoint set); Prim's and Kruskal's algorithms cut link cost by 71%. Backed by 248 xUnit tests.<br/><b>90%</b></p>
+<p align="center">A .NET 10 API and Blazor WebAssembly client that monitor a simulated sensor mesh. Built on data structures I wrote from scratch (AVL tree, min-heap, graph, disjoint set); Prim's and Kruskal's algorithms cut link cost by 71%. Backed by 248 xUnit tests.<br/><b>Project mark: 94%</b></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
@@ -108,7 +108,7 @@
 <h3 align="center">🚚 TechMove Logistics</h3>
 <p align="center"><b>Logistics management system</b></p>
 
-<p align="center">A layered ASP.NET Core MVC frontend and RESTful Web API for clients, contracts, signed PDF agreements and service requests, with Firebase role-based access, live USD-to-ZAR conversion and Docker Compose.<br/><b>89%</b></p>
+<p align="center">A layered ASP.NET Core MVC frontend and RESTful Web API for clients, contracts, signed PDF agreements and service requests, with Firebase role-based access, live USD-to-ZAR conversion and Docker Compose.<br/><b>Project mark: 91%</b></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
@@ -125,7 +125,7 @@
 <h3 align="center">🛒 ABC Retailer</h3>
 <p align="center"><b>Cloud retail application</b></p>
 
-<p align="center">A retail web app on Azure App Service backed by a serverless Azure Functions API, using Table, Blob, Queue and File storage, queue-triggered order processing and Azure SQL.<br/><b>83%</b></p>
+<p align="center">A retail web app on Azure App Service backed by a serverless Azure Functions API, using Table, Blob, Queue and File storage, queue-triggered order processing and Azure SQL.<br/><b>Project mark: 85%</b></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Azure_Functions-0062AD?style=flat-square"/>
@@ -216,8 +216,8 @@
 
 <table>
 <tr>
-<td align="center" width="33%">🥉<br/><b>Placed 3rd out of 22 groups in the modules Expo.</b><br/>Verteco SmartJob<br/><i>Information Systems 3E</i></td>
-<td align="center" width="33%">🎓<br/><b>Top results</b><br/>94% · 93% · 90% · 90% · 89%<br/><i>Emeris (formerly IIE MSA)</i></td>
+<td align="center" width="33%">🥉<br/><b>Placed 3rd out of 22 groups in the modules Expo for our campus.</b><br/>Verteco SmartJob<br/><i>Information Systems 3E</i></td>
+<td align="center" width="33%">🎓<br/><b>17 distinctions in 24 modules</b><br/>84% final-year average<br/><i>Emeris (formerly IIE MSA)</i></td>
 <td align="center" width="33%">📜<br/><b>Certificate in Full Stack Development</b><br/>FNB App Academy / IT Varsity<br/><i>July 2025</i></td>
 </tr>
 </table>
@@ -240,7 +240,7 @@
 
 ## 🎯 Current Focus
 
-- 🎓 Graduating with my BCIS degree (ceremony expected **April 2027**)
+- 🎓 BCIS degree completed; graduation ceremony expected **April 2027**
 - ☁️ Completing **Azure Fundamentals (AZ-900)**
 - 🚀 Starting my career as a **graduate or junior software developer**
 
@@ -252,6 +252,7 @@
 
 <a href="https://www.linkedin.com/in/moegammad-yaaseen-alexander"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/Moe-Alex"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:Moegammad.yaaseen@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
