@@ -20,7 +20,7 @@
 
 - 🎓 Completed a **BCIS in Application Development** (NQF 7) at **Emeris** (formerly IIE MSA) in 2026
 - 🏆 **17 distinctions** across 24 modules, with an **84% final-year average**
-- 💼 **Project Manager** on a real client project (Verteco). **Placed 3rd out of 22 groups in the modules Expo for our campus.**
+- 💼 **Project Manager** on a real client project (Verteco). **Placed 2nd out of 20 groups in the modules Expo for our campus.**
 - ⚙️ **DevOps lead** on two team projects: Docker, CI/CD pipelines and cloud deployment
 - 📍 Based in **Johannesburg, South Africa**
 - 🎯 **Open to graduate and junior software developer roles**
@@ -36,7 +36,7 @@
 <h3 align="center">🛠️ Verteco SmartJob</h3>
 <p align="center"><b>Job-card system for a real client</b></p>
 
-<p align="center">A web and mobile system for field technicians: an ASP.NET Core MVC manager console, a .NET 10 REST API and an offline-capable .NET MAUI Android app on Azure. I was Project Manager of a six-person team and built the security layer (JWT, PBKDF2, lockout, audit trail).<br/><b>Project mark: 84%. Placed 3rd out of 22 groups in the modules Expo for our campus.</b></p>
+<p align="center">A web and mobile system for field technicians: an ASP.NET Core MVC manager console, a .NET 10 REST API and an offline-capable .NET MAUI Android app on Azure. I was Project Manager of a six-person team and built the security layer (JWT, PBKDF2, lockout, audit trail).<br/><b>Project mark: 84%. Placed 2nd out of 20 groups in the modules Expo for our campus.</b></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
@@ -216,7 +216,7 @@
 
 <table>
 <tr>
-<td align="center" width="33%">🥉<br/><b>Placed 3rd out of 22 groups in the modules Expo for our campus.</b><br/>Verteco SmartJob<br/><i>Information Systems 3E</i></td>
+<td align="center" width="33%">🥈<br/><b>Placed 2nd out of 20 groups in the modules Expo for our campus.</b><br/>Verteco SmartJob<br/><i>Information Systems 3E</i></td>
 <td align="center" width="33%">🎓<br/><b>17 distinctions in 24 modules</b><br/>84% final-year average<br/><i>Emeris (formerly IIE MSA)</i></td>
 <td align="center" width="33%">📜<br/><b>Certificate in Full Stack Development</b><br/>FNB App Academy / IT Varsity<br/><i>July 2025</i></td>
 </tr>
